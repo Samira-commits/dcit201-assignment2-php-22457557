@@ -1,0 +1,19 @@
+
+# PHP dependencies
+/vendor/
+
+# Environment and configuration secrets
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
